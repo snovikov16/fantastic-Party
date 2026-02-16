@@ -1,0 +1,59 @@
+body {
+    font-family: sans-serif;
+}
+header {
+    background-color: lightblue;
+}
+h1 {
+    color:blue;
+    background-color: lightblue;
+    text-align:center;
+    border-radius: 10px;
+}
+footer p {
+    border:1px solid black
+}
+select {
+    padding:10px;
+    background-color: white;
+    color: royalblue;
+    border-radius: 10px;
+    font-size:20px;
+    border:3px solid navy;
+}
+select option {
+    color:white;
+    background-color: navy;
+}
+nav a {
+    padding:5px;
+    margin:20px;
+    font-size:20px;
+    text-decoration: none;
+    color:white;
+    border:3px solid navy;
+    border-radius: 10px;
+    background-color:navy;
+}
+.xfd {
+    background-color: white;
+    color:royalblue;
+}
+main {
+    margin-top:30px;
+    padding:20px;
+    
+}
+p p {
+    background-color: PERU;
+}
+.xfd {
+    background-color: rgb(219, 99, 19);
+    color:white;
+    border-radius: 10px;
+    padding:10px
+}
+h2 {
+    color:blue;
+    font-size:40px;
+}
